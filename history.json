@@ -1,6 +1,6 @@
 {
   "repository": "MaxinFN/pinyin-annotator",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "points": [
     {
       "date": "2026-10-09",
@@ -276,6 +276,10 @@
     },
     {
       "date": "2026-12-17",
+      "stars": 0
+    },
+    {
+      "date": "2026-12-18",
       "stars": 0
     }
   ]
